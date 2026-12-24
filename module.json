@@ -1,0 +1,47 @@
+{
+  "module_id": "freebird.semantic-integrations.f-42-00",
+  "module_type": "semantic_integrations",
+  "dependency_types": {
+    "references": [
+      "freebird.non-reference-definitions.finrep",
+      "freebird.reference-definitions.shared",
+      "freebird.semantic-integrations.shared"
+    ],
+    "derived_from": []
+  },
+  "source_repo": "",
+  "source_commit": "",
+  "notes": [
+    "Report-scoped semantic mapping assignments for f-42-00."
+  ],
+  "artefacts": [
+    {
+      "source_file": "artefacts/smcubes_artefacts/mapping_to_cube.csv",
+      "output_file": "artefacts/smcubes_artefacts/mapping_to_cube.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "mapping_to_cube",
+      "row_selector": "rows selected by report-scoped mapping identifier",
+      "rows_expected": 1,
+      "rows_written": 1,
+      "sha256": "69061aa10781ec5bd7783d83238c5f4426fc50992547355fec286567083f1750"
+    }
+  ],
+  "version": "v1.3.0",
+  "dependency_versions": {
+    "freebird.non-reference-definitions.finrep": "v1.3.0",
+    "freebird.reference-definitions.shared": "v1.3.0",
+    "freebird.semantic-integrations.shared": "v1.3.0"
+  },
+  "repository_source": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.semantic-integrations.f-42-00",
+    "branch": "v1.3.0",
+    "path": "."
+  },
+  "extracted_from": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.workspace.finrep-all",
+    "branch": "main",
+    "commit": "d4c647d528d5ed63bc58ab8df835f6524355a42e",
+    "path": "modules/freebird.semantic-integrations.f-42-00"
+  },
+  "artefact_paths": "module"
+}
